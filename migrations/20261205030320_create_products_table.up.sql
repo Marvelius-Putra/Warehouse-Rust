@@ -8,7 +8,9 @@ CREATE TABLE products
     about       TEXT,
     thumbnail   TEXT,
     price       BIGINT       NOT NULL DEFAULT 0,
-    is_popular  BOOLEAN               DEFAULT FALSE
+    is_popular  BOOLEAN               DEFAULT FALSE,
+    created_at  TIMESTAMP             DEFAULT CURRENT_TIMESTAMP,
+    updated_at  TIMESTAMP             DEFAULT CURRENT_TIMESTAMP
 );
 
 CREATE INDEX idx_products_category_id ON products (category_id);
